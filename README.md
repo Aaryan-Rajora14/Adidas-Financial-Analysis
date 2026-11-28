@@ -79,4 +79,3 @@ Made with ❤️ for aspiring data analysts and BI developers.
 New Nvidia Dashboard Has Arrived!!
 
 This is the Fourth Dashboard.
-every day i start out then i cry my heart out
